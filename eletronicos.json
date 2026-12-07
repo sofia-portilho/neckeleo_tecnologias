@@ -1,0 +1,77 @@
+
+{
+  "produtos": [
+    {
+      "id": 1,
+      "nome": "iPhone 15",
+      "descricao": "Smartphone Apple com 128GB de armazenamento.",
+      "preco": 3999.9,
+      "estoque": 15,
+      "imagem": "img/iphone15.png",
+      "marca": "Apple"
+    },
+    {
+      "id": 2,
+      "nome": "Samsung Galaxy S24",
+      "descricao": "Smartphone Samsung com 256GB de armazenamento.",
+      "preco": 3499.9,
+      "estoque": 20,
+      "imagem": "img/galaxys24.png",
+      "marca": "Samsung"
+    },
+    {
+      "id": 3,
+      "nome": "Notebook Lenovo IdeaPad",
+      "descricao": "Notebook Intel Core i5 com 8GB de RAM.",
+      "preco": 2899.9,
+      "estoque": 10,
+      "imagem": "img/lenovo.png",
+      "marca": "Lenovo"
+    },
+    {
+      "id": 4,
+      "nome": "Mouse Logitech G203",
+      "descricao": "Mouse gamer com iluminação RGB.",
+      "preco": 149.9,
+      "estoque": 35,
+      "imagem": "img/mouse.png",
+      "marca": "Logitech"
+    },
+    {
+      "id": 5,
+      "nome": "Teclado Mecânico Redragon",
+      "descricao": "Teclado mecânico com iluminação RGB.",
+      "preco": 249.9,
+      "estoque": 18,
+      "imagem": "img/teclado.png",
+      "marca": "Redragon"
+    },
+    {
+      "id": 6,
+      "nome": "Fone JBL Tune 510BT",
+      "descricao": "Fone de ouvido Bluetooth sem fio.",
+      "preco": 199.9,
+      "estoque": 25,
+      "imagem": "img/jbl.png",
+      "marca": "JBL"
+    },
+    {
+      "id": 7,
+      "nome": "Carregador USB-C",
+      "descricao": "Carregador rápido de 25W.",
+      "preco": 89.9,
+      "estoque": 40,
+      "imagem": "img/carregador.png",
+      "marca": "Samsung"
+    },
+    {
+      "id": 8,
+      "nome": "Monitor LG 24 polegadas",
+      "descricao": "Monitor Full HD de 24 polegadas.",
+      "preco": 899.9,
+      "estoque": 12,
+      "imagem": "img/monitor.png",
+      "marca": "LG"
+    }
+  ]
+}
