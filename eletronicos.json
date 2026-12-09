@@ -7,7 +7,7 @@
       "descricao": "Smartphone Apple com 128GB de armazenamento.",
       "preco": 3999.9,
       "estoque": 15,
-      "imagem": "img/iphone15.png",
+      "imagem": "img/iphone15.jpg",
       "marca": "Apple"
     },
     {
@@ -16,7 +16,7 @@
       "descricao": "Smartphone Samsung com 256GB de armazenamento.",
       "preco": 3499.9,
       "estoque": 20,
-      "imagem": "img/galaxys24.png",
+      "imagem": "img/sansumg.jpg",
       "marca": "Samsung"
     },
     {
@@ -25,7 +25,7 @@
       "descricao": "Notebook Intel Core i5 com 8GB de RAM.",
       "preco": 2899.9,
       "estoque": 10,
-      "imagem": "img/lenovo.png",
+      "imagem": "img/notebbok.jpg",
       "marca": "Lenovo"
     },
     {
@@ -52,7 +52,7 @@
       "descricao": "Fone de ouvido Bluetooth sem fio.",
       "preco": 199.9,
       "estoque": 25,
-      "imagem": "img/jbl.png",
+      "imagem": "img/fone.jpg",
       "marca": "JBL"
     },
     {
@@ -61,7 +61,7 @@
       "descricao": "Carregador rápido de 25W.",
       "preco": 89.9,
       "estoque": 40,
-      "imagem": "img/carregador.png",
+      "imagem": "img/carregador.jpg",
       "marca": "Samsung"
     },
     {
@@ -70,7 +70,7 @@
       "descricao": "Monitor Full HD de 24 polegadas.",
       "preco": 899.9,
       "estoque": 12,
-      "imagem": "img/monitor.png",
+      "imagem": "img/monitor.jpg",
       "marca": "LG"
     }
   ]
